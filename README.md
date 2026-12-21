@@ -8,6 +8,7 @@ Agent skills by **Yi Sun (孙益)**, TCM and rehabilitation physician in Yuyao, 
 | Skill | 说明 |
 |---|---|
 | [wechat-official-account-publishing](skills/wechat-official-account-publishing/SKILL.md) | 微信公众号发文流程：空白草稿测粘贴、图片单独上传、只存草稿、保存后回读核对 |
+| [toutiao-health-publishing](skills/toutiao-health-publishing/SKILL.md) | 今日头条健康科普发布：第三方稿审计、标题30字内、审核触发词预检、配图核查、全文确认后发布 |
 
 ## About
 
